@@ -1,6 +1,5 @@
-# Db2 LUW Defects
-
-Compiled by Woong Choi · December 16, 2026
+# My Published Db2LUW Defect List
+Last modified: December 16, 2026
 
 A list of Db2 for Linux, UNIX and Windows defects that I raised and that were published by IBM.
 
